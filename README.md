@@ -16,7 +16,7 @@ Navigate museum exhibits, evade guards and security cameras, solve environmental
 
 
 <p align="center">
-    <img src="Visuals/gameplay.gif" alt="Second Hand Treasure gameplay" width="800">
+    <img src="Visuals/Gameplay.gif" alt="Second Hand Treasure gameplay" width="800">
     <br>
 </p>
 
@@ -61,9 +61,9 @@ allowing different characters to navigate the same room under different constrai
 
 
 
--[VoxelPathfinder.cs](Assets/Scripts/Gameplay/VoxelPathfinder.cs)
+- [VoxelPathfinder.cs](Assets/Scripts/Gameplay/VoxelPathfinder.cs)
 
--[VoxelMap.cs](Assets/Scripts/Gameplay/VoxelMap.cs)
+- [VoxelMap.cs](Assets/Scripts/Gameplay/VoxelMap.cs)
 
 
 
