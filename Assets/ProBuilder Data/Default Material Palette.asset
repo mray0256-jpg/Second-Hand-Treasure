@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f1ca63a91b17724bbd99c8fa67e0180, type: 3}
+  m_Name: Default Material Palette
+  m_EditorClassIdentifier: Unity.ProBuilder.Editor::UnityEditor.ProBuilder.MaterialPalette
+  array:
+  - {fileID: 2100000, guid: c22777d6e868e4f2fb421913386b154e, type: 2}
+  - {fileID: 2100000, guid: 379dee428f25b29488a75237a2855bdc, type: 2}
+  - {fileID: 2100000, guid: 8216fe6633172fe43b86fa34d4bf9be1, type: 2}
+  - {fileID: 2100000, guid: 75d6bc9a9e2c32f4e986b3c2a7f683da, type: 2}
+  - {fileID: 2100000, guid: c46a43e580ea8a84fbd14683e4d78db2, type: 2}
+  - {fileID: 2100000, guid: 65fc90be4483f3e4ebda7685a744107c, type: 2}
+  - {fileID: 2100000, guid: 3da6b7eae8844f241a3daf4076b67b41, type: 2}
+  - {fileID: 2100000, guid: 06fe431a788c3b9458e86e4ed9151ad0, type: 2}
+  - {fileID: 2100000, guid: ca16c990d7be0fa4aa7108884fdcec59, type: 2}
+  - {fileID: 2100000, guid: 5a0a9a2c7472f0845b8af42b48fdd977, type: 2}
+  - {fileID: 2100000, guid: 1ba630b6f18a6a04cbf1d432d00cbb6d, type: 2}
+  - {fileID: 2100000, guid: d5d6ca1a48052564b8534a71a136a740, type: 2}
+  - {fileID: 2100000, guid: 455a48f74a606564289f4df73c3fdb9d, type: 2}
+  - {fileID: 2100000, guid: 4f9563fa740a11a48a73b1c461e9eaab, type: 2}
+  - {fileID: 2100000, guid: fde1d0cfe8346744cb0d188636725deb, type: 2}
+  - {fileID: 2100000, guid: 57f59fbd1a337a64e99c42c126bf6d40, type: 2}

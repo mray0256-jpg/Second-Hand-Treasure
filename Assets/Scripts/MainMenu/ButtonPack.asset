@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 51e94706aa1f0054fb90fc30c71042f7, type: 3}
+  m_Name: ButtonPack
+  m_EditorClassIdentifier: Assembly-CSharp::LevelPackSO
+  defaultPack: 0
+  packPrice: 2500
+  packTex: {fileID: 2800000, guid: b20dc5a43aae5c442849630afde82995, type: 3}
+  packDescription: 'Button Pack
+
+    5 Levels
+
+    $2500'
+  packRooms:
+  - {fileID: 11400000, guid: 5abef9b314c91ec4497e3ad5dd0efdbc, type: 2}
+  - {fileID: 11400000, guid: 47962641577eb964d9e228dcdbf814e6, type: 2}
+  - {fileID: 11400000, guid: 0eaf11b61be3ad343b7b33558babe7a2, type: 2}
+  - {fileID: 11400000, guid: c3274a9679fdd184b80b5762cf8c9128, type: 2}
+  - {fileID: 11400000, guid: a1e43b27bb2967241a070446e0b47ce8, type: 2}
+  tutorialLevels: 2

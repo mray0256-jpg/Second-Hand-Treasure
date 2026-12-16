@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 51e94706aa1f0054fb90fc30c71042f7, type: 3}
+  m_Name: PyramidPack
+  m_EditorClassIdentifier: Assembly-CSharp::LevelPackSO
+  defaultPack: 0
+  packPrice: 1250
+  packTex: {fileID: 2800000, guid: 029cbeaf584079a49998a09c04108de3, type: 3}
+  packDescription: 'Pyramid Pack
+
+    3 Levels
+
+    $1250'
+  packRooms:
+  - {fileID: 11400000, guid: 728283c41b8e5b54c9dadb9a6aff7f15, type: 2}
+  - {fileID: 11400000, guid: 197083e73e69e4040aec131f35246626, type: 2}
+  - {fileID: 11400000, guid: 50946a309e4d2234c97a31253825e048, type: 2}
+  tutorialLevels: 0

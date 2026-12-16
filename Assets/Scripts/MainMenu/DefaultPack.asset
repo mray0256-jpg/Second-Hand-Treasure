@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 51e94706aa1f0054fb90fc30c71042f7, type: 3}
+  m_Name: DefaultPack
+  m_EditorClassIdentifier: Assembly-CSharp::LevelPackSO
+  defaultPack: 1
+  packPrice: 0
+  packTex: {fileID: 2800000, guid: 368f6ae351fa73f4b986c534a380fcf5, type: 3}
+  packDescription: 'Default Pack
+
+    10 Levels
+
+    Free!'
+  packRooms:
+  - {fileID: 11400000, guid: bfd379fe60dbaf44c8f747b7c6852fb1, type: 2}
+  - {fileID: 11400000, guid: b783e9cc68b647a4f8b26cde1f68ae55, type: 2}
+  - {fileID: 11400000, guid: 582cc25ffb2313543888ea8f156311b5, type: 2}
+  - {fileID: 11400000, guid: ea2893f34808b7942b546cbd4b943b27, type: 2}
+  - {fileID: 11400000, guid: 9faf7fd63fcadb747bac382e4efe2a74, type: 2}
+  - {fileID: 11400000, guid: 33e2d5731e0358146a6f51bd2324daa8, type: 2}
+  - {fileID: 11400000, guid: f8dc04cf81a7fe94494a131987b248b5, type: 2}
+  tutorialLevels: 3
