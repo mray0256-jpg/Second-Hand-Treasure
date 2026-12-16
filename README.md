@@ -16,7 +16,7 @@ Navigate museum exhibits, evade guards and security cameras, solve environmental
 
 
 <p align="center">
-    <img src="visuals/gameplay.gif" alt="Second Hand Treasure gameplay" width="800">
+    <img src="Visuals/Gameplay.gif" alt="Second Hand Treasure gameplay" width="800">
     <br>
 </p>
 
@@ -33,7 +33,7 @@ several minigames, and a variety of security systems and environmental obstacles
 
 
 <p align="center">
-  <img src="visuals/level-pack.png" alt="Level pack selection menu" width="650">
+  <img src="Visuals/level-pack.png" alt="Level pack selection menu" width="650">
   <br>
   <em>Level selection and unlockable room packs.</em>
 </p>
@@ -61,9 +61,8 @@ allowing different characters to navigate the same room under different constrai
 
 
 
--[VoxelPathfinder.cs](Assets/Scripts/Gameplay/VoxelPathfinder.cs)
-
--[VoxelMap.cs](Assets/Scripts/Gameplay/VoxelMap.cs)
+- [VoxelPathfinder.cs](Assets/Scripts/Gameplay/VoxelPathfinder.cs)
+- [VoxelMap.cs](Assets/Scripts/Gameplay/VoxelMap.cs)
 
 
 
@@ -137,7 +136,11 @@ git lfs pull
 Open the project through Unity Hub, load `Assets/MuseumScene.unity`,
 and enter Play Mode.
 
-
+<p align="center">
+  <img src="Visuals/print.jpeg" alt="3D Printed Scene" width="650">
+  <br>
+  <em>3D print I made of one of the levels!</em>
+</p>
 
 ## Team
 
