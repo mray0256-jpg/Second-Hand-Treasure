@@ -16,7 +16,7 @@ Navigate museum exhibits, evade guards and security cameras, solve environmental
 
 
 <p align="center">
-    <img src="visuals/gameplay.gif" alt="Second Hand Treasure gameplay" width="800">
+    <img src="Visuals/gameplay.gif" alt="Second Hand Treasure gameplay" width="800">
     <br>
 </p>
 
@@ -33,7 +33,7 @@ several minigames, and a variety of security systems and environmental obstacles
 
 
 <p align="center">
-  <img src="visuals/level-pack.png" alt="Level pack selection menu" width="650">
+  <img src="Visuals/level-pack.png" alt="Level pack selection menu" width="650">
   <br>
   <em>Level selection and unlockable room packs.</em>
 </p>
