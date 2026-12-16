@@ -62,7 +62,6 @@ allowing different characters to navigate the same room under different constrai
 
 
 - [VoxelPathfinder.cs](Assets/Scripts/Gameplay/VoxelPathfinder.cs)
-
 - [VoxelMap.cs](Assets/Scripts/Gameplay/VoxelMap.cs)
 
 
