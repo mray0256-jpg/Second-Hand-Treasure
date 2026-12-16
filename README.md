@@ -136,7 +136,11 @@ git lfs pull
 Open the project through Unity Hub, load `Assets/MuseumScene.unity`,
 and enter Play Mode.
 
-
+<p align="center">
+  <img src="Visuals/print.jpeg" alt="Level pack selection menu" width="650">
+  <br>
+  <em>3D print I made of one of the levels!</em>
+</p>
 
 ## Team
 
