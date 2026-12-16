@@ -2,18 +2,11 @@
 
 
 
-**[Play in your browser on itch.io](https://steviegw.itch.io/second-hand-treasure)**
+**[Play on itch.io](https://steviegw.itch.io/second-hand-treasure)**
 
 
 
 A museum heist game developed for the GMTK Game Jam 2026.
-
-
-After learning that a local museum's collection is worth millions, Robin Temu Sam decides to help himself to a few artifacts. 
-Unfortunately, he only has a few minutes to get away with it.
-Navigate museum exhibits, evade guards and security cameras, solve environmental puzzles, and steal as much as possible before time runs out.
-
-
 
 <p align="center">
     <img src="Visuals/Gameplay.gif" alt="Second Hand Treasure gameplay" width="800">
